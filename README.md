@@ -43,7 +43,21 @@ Se desarrolló un sistema integrado que permite centralizar el registro de gasto
 
 ## 06. EVIDENCIAS DEL PROYECTO
 
-*Próximamente se incorporarán capturas del formulario, los flujos de automatización y el dashboard.*
+### 01. Registro de gastos — Microsoft Forms
+
+![Formulario de registro](./01.%20Formulario%20de%20registro.png)
+
+### 02. Automatización — Power Automate
+
+![Automatización del registro y alertas](./02.%20Automatizaci%C3%B3n%20en%20Power%20Automate.png)
+
+### 03. Base de datos — Excel
+
+![Base de datos de gastos](./03.%20Base%20de%20datos.png)
+
+### 04. Dashboard — Power BI
+
+![Dashboard final de control de gastos](./04.%20Dashboard%20Final.png)
 
 ## 07. APRENDIZAJES
 
